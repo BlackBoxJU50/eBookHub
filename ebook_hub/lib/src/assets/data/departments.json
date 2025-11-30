@@ -1,0 +1,24 @@
+[
+  {
+    "id": "CSE",
+    "name": "Computer Science & Engineering",
+    "years": [
+      { "label": "3rd Year 1st Semester", "code": "Y3S1" },
+      { "label": "3rd Year 2nd Semester", "code": "Y3S2" }
+    ]
+  },
+  {
+    "id": "Physics",
+    "name": "Physics",
+    "years": [
+      { "label": "2nd Year 1st Semester", "code": "Y2S1" }
+    ]
+  },
+  {
+    "id": "Chemistry",
+    "name": "Chemistry",
+    "years": [
+      { "label": "1st Year 1st Semester", "code": "Y1S1" }
+    ]
+  }
+]

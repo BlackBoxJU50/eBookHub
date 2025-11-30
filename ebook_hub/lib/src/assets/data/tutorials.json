@@ -1,0 +1,4 @@
+[
+  { "id": "TUT1", "departmentId": "CSE", "yearCode": "Y3S1", "title": "Data Telecommunication Tutorial Questions", "sem": "3rd Year 1st Semester" },
+  { "id": "TUT2", "departmentId": "Physics", "yearCode": "Y2S1", "title": "Quantum Mechanics Tutorial Questions", "sem": "2nd Year 1st Semester" }
+]

@@ -1,0 +1,42 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "ebook-hub-bcf7a",
+          "appId": "1:1052167481384:android:c41afcc82b71338d922d1d",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "ebook-hub-bcf7a",
+          "configurations": {
+            "android": "1:1052167481384:android:c41afcc82b71338d922d1d",
+            "ios": "1:1052167481384:ios:d327e349c7a7ce31922d1d",
+            "macos": "1:1052167481384:ios:d327e349c7a7ce31922d1d",
+            "web": "1:1052167481384:web:cee30aa32fb1e203922d1d",
+            "windows": "1:1052167481384:web:6e4c71b5f11bf800922d1d"
+          }
+        }
+      }
+    }
+  },
+  "functions": [
+    {
+      "source": "functions",
+      "codebase": "default",
+      "disallowLegacyRuntimeConfig": true,
+      "ignore": [
+        "node_modules",
+        ".git",
+        "firebase-debug.log",
+        "firebase-debug.*.log",
+        "*.local"
+      ],
+      "predeploy": [
+        "npm --prefix \"$RESOURCE_DIR\" run lint"
+      ]
+    }
+  ]
+}

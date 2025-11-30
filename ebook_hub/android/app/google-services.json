@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "1052167481384",
+    "project_id": "ebook-hub-bcf7a",
+    "storage_bucket": "ebook-hub-bcf7a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1052167481384:android:c41afcc82b71338d922d1d",
+        "android_client_info": {
+          "package_name": "com.example.ebook_hub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDLF2ANbj4goB6ly91NpYmWf-ro-tENsSw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1052167481384:android:c3781d00f2b2cee7922d1d",
+        "android_client_info": {
+          "package_name": "com.hasib.ebookhub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDLF2ANbj4goB6ly91NpYmWf-ro-tENsSw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

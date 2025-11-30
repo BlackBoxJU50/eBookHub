@@ -1,0 +1,4 @@
+[
+  { "id": "CSE321", "departmentId": "CSE", "yearCode": "Y3S1", "title": "Data Telecommunication", "code": "CSE-321" },
+  { "id": "PHY201", "departmentId": "Physics", "yearCode": "Y2S1", "title": "Quantum Mechanics", "code": "PHY-201" }
+]
